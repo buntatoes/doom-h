@@ -1,0 +1,12 @@
+[package]
+name = "doom-h"
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+entry = "src/main.hln"
+opt = 2
+
+[dependencies]
+hlwin = "../hllibs/hlwin"
+hl_audio = "../hllibs/hl_audio"
+hl_gamepad = "../hllibs/hl_gamepad"
+hl_cli = "../hllibs/hl_cli"

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=doom-h
+GenericName=First-Person Shooter Engine
+Comment=Clean-room 2.5D WAD/BSP first-person engine written in H
+Exec=/opt/doom-h/bin/doom-h
+Icon=doom-h
+Terminal=false
+Categories=Game;ActionGame;
+Keywords=doom;freedoom;fps;wad;game;
+StartupWMClass=doom-h

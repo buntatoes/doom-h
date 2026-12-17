@@ -1,0 +1,10 @@
+build/
+.local-wads/
+*.wad
+*.WAD
+*.ppm
+*.png
+*.hds
+*.o
+*.obj
+doom_h_shot_*.png
