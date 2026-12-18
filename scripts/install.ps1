@@ -6,7 +6,7 @@
 # Menu shortcut, and download BSD-3-Clause Freedoom 0.13.0 WADs.
 #
 # Remote usage:
-#   irm https://raw.githubusercontent.com/buntatoes/doom-h/main/scripts/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/hlangdev/doom-h/main/scripts/install.ps1 | iex
 # Local checkout usage:
 #   .\scripts\install.ps1 -Local [-System] [-Prefix DIR] [-NoWads]
 
@@ -22,7 +22,7 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$Repo = if ($env:DOOM_H_REPO) { $env:DOOM_H_REPO } else { "buntatoes/doom-h" }
+$Repo = if ($env:DOOM_H_REPO) { $env:DOOM_H_REPO } else { "hlangdev/doom-h" }
 if ($Version -eq "latest" -and $env:DOOM_H_VERSION) {
     $Version = $env:DOOM_H_VERSION
 }
@@ -187,7 +187,7 @@ try {
             $CloneLibs = Join-Path $TmpDir "hllibs"
             & git clone --depth 1 "https://github.com/$Repo.git" $CloneDoom
             if ($LASTEXITCODE -ne 0) { throw "git clone doom-h failed." }
-            & git clone --depth 1 "https://github.com/buntatoes/hllibs.git" $CloneLibs
+            & git clone --depth 1 "https://github.com/hlangdev/hllibs.git" $CloneLibs
             if ($LASTEXITCODE -ne 0) { throw "git clone hllibs failed." }
 
             New-Item -ItemType Directory -Path (Join-Path $CloneDoom "build") -Force | Out-Null

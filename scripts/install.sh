@@ -6,13 +6,13 @@
 # (or $HOME/.local/opt/doom-h with --user) and register desktop/app launchers.
 #
 # Remote usage:
-#   curl -fsSL https://raw.githubusercontent.com/buntatoes/doom-h/main/scripts/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/hlangdev/doom-h/main/scripts/install.sh | sh
 # Local checkout usage:
 #   ./scripts/install.sh --local [--user] [--prefix DIR] [--no-wads]
 
 set -eu
 
-REPO="${DOOM_H_REPO:-buntatoes/doom-h}"
+REPO="${DOOM_H_REPO:-hlangdev/doom-h}"
 VERSION="${DOOM_H_VERSION:-latest}"
 FREEDOOM_VER="0.13.0"
 FREEDOOM_URL="https://github.com/freedoom/freedoom/releases/download/v${FREEDOOM_VER}/freedoom-${FREEDOOM_VER}.zip"
@@ -186,7 +186,7 @@ else
   elif command -v hlc >/dev/null 2>&1 && command -v git >/dev/null 2>&1; then
     echo "Release archive not found; building doom-h from source with hlc..."
     git clone --depth 1 "https://github.com/${REPO}.git" "$TMP_DIR/doom-h"
-    git clone --depth 1 "https://github.com/buntatoes/hllibs.git" "$TMP_DIR/hllibs"
+    git clone --depth 1 "https://github.com/hlangdev/hllibs.git" "$TMP_DIR/hllibs"
     run_make -C "$TMP_DIR/doom-h" build
     SRC_BIN="$TMP_DIR/doom-h/build/doom-h"
     SRC_SVG="$TMP_DIR/doom-h/assets/doom-h.svg"
@@ -238,7 +238,7 @@ if [ "$OS" = "darwin" ]; then
   <key>CFBundleDisplayName</key>
   <string>doom-h</string>
   <key>CFBundleIdentifier</key>
-  <string>io.github.buntatoes.doom-h</string>
+  <string>io.github.hlangdev.doom-h</string>
   <key>CFBundleVersion</key>
   <string>0.1.0</string>
   <key>CFBundleShortVersionString</key>

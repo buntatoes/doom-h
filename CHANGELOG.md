@@ -21,5 +21,5 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Native cross-platform windowing, pointer-lock mouselook, held-key input, gamepad controls, and CLI parsing (`src/main.hln`) via `hlwin`, `hl_gamepad`, and `hl_cli`.
 - Cross-platform POSIX installer (`scripts/install.sh`) for Linux (Hyprland, KDE Plasma, GNOME desktop entry and hicolor icon registration), FreeBSD (`fetch`/`gmake` fallback and `/usr/local/share/applications`), and macOS (`/opt/homebrew/bin` or `/usr/local/bin` symlink and `.app` bundle for Spotlight and Launchpad).
 - Windows PowerShell installer (`scripts/install.ps1`) with Zip-Slip archive validation, clean `PATH` updates, Start Menu shortcut creation, and Freedoom 0.13.0 WAD setup.
-- Homebrew formula (`buntatoes/tap/doom-h`) supporting macOS and Linux with verified Freedoom 0.13.0 WAD packaging.
+- Homebrew formula (`hlangdev/hlang/doom-h`) supporting macOS and Linux with verified Freedoom 0.13.0 WAD packaging.
 - Unit, renderer, gameplay/audio, procedural generation, and integration test suites (`tests/core_test.hln`, `tests/world_audio_test.hln`, `tests/render_test.hln`, `tests/procgen_test.hln`, `tests/integration_test.hln`).
